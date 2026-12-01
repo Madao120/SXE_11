@@ -114,8 +114,9 @@ Creación de proyectos, tareas y asignaciones.
 Funciones Enterprise:
 Hojas de hora avanzadas y planificación.
 
-
+<br>
 Point of Sale
+
 https://www.odoo.com/documentation/19.0/es/applications/sales/point_of_sale.html
 
 Funciones Básicas:
@@ -124,7 +125,9 @@ Venta, cobros y pedidos de productos, también tiene funciones de caja y devoluc
 Funciones Enterprise:
 Integraciones avanzadas específicas de ciertos sectores.
 
+<br>
 Employees
+
 https://www.odoo.com/documentation/19.0/es/applications/hr/employees.html
 
 Funciones Básicas:
@@ -142,7 +145,7 @@ He implementado los empleados: Bob Esponja, Calamardo y Don Cangrejo. (Me dolía
 ## Incidencias
  Fecha | Explicación | Problema | Solución |
 | :--- | :--- | :--- | :--- |
-| 20-11-2026 | Me confundí con el correo de entrada de odoo | Pensaba que era el que se puso en el env | No hubo, empecé la base de datos desde 0 |
+| 20-11-2026 | Me confundí con el correo de entrada de odoo. | Pensaba que era el que se puso en el env | No hubo solución, empecé la base de datos desde 0. |
 | 30-11-2026 | Datos duplicados | Resulta, que mientras importaba datos, estaba haciendo pruebas de importación y sin querer forcé ciertas columnas, las cuales a futuro resultarían ser duplicados | Borré las duplicaciones antes de realizar ninguna acción con estos duplicados. |
 | 01-12-2026 | Servidores Odoo | Cuando trataba de buscar información sobre módulos nuevos para el ejercicio 7, dió la coincidencia de que los servidores de odoo estaban en mantenimiento, por lo que no pude informarme de los módulos cuando podía| Busqué las características por otros medios, como foros e IA, al final me acabé decantando por la opción de Employees porque es la que veía más urgente en una situación real (Aunque la IA me decía Projects) |
 
