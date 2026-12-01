@@ -21,7 +21,7 @@ facturación, del diario de banco con el IBAN y de tu usuario con las funciones 
 activadas.
 
 ### Captura compañía
-![alt text](/capturas/e2Compañia.png.png)
+![alt text](/capturas/e2Compañia.png)
 
 ### Captura Ajustes facturacion
 ![alt text](/capturas/e2FacturacionAjustes.png)
@@ -96,7 +96,7 @@ EXPORTACIÓN Y VERIFICACIÓN completa la tabla en el README, guarda las exportac
 | Clientes | 8 | 8 | Son iguales, no hay diferencia de datos. |
 | Proveedores | 5 | 5 | Son iguales, no hay diferencia de datos. |
 | Personas de Contacto | 12 | 12 | Son iguales, no hay diferencia de datos. |
-| Productos | 14 | 17 | 3 Filas de diferencia.  |
+| Productos | 14 | 17 | 3 Filas de diferencia. Esto debido a que Odoo realiza 3 productos por defecto al iniciarlo. |
 | Facturas Emitidas | 13 | 6 | 7 Filas de diferencia. Por cada producto de la factura, era una fila más en la hoja, sin embargo, Odoo junta estos datos en una sola fila de factura, no realiza más filas porque haya más productos. |
 | Facturas Recibidas | 8 | 5 | 3 Filas de diferencia. Por cada producto de la factura, era una fila más en la hoja, sin embargo, Odoo junta estos datos en una sola fila de factura, no realiza más filas porque haya más productos. |
 
@@ -133,10 +133,10 @@ Hojas de personal, departamentos y equipos.
 Funciones Enterprise:
 Funciones avanzadas, como firmas electrónicas, evaluaciones, etc.
 
-Opción Escogida (Employees)
-Me he decantado por esta opción porque siento que es un apartado fundamental y por tratar de ser más realista con el proyecto, de esta forma estableciendo los empleados de PargelaPlus de forma sencilla y rápida.
+### Opción Escogida (Employees-Empleados en español)
+Me he decantado por esta opción porque siento que es un apartado fundamental en una empresa  y por tratar de ser más realista con el proyecto, de esta forma estableciendo los empleados de PargelaPlus de forma sencilla y rápida.
 
-He implementado los empleados: Bob Esponja, Calamardo y Don Cangrejo. (Me dolía la cabeza no tenía imaginación en ese momento).
+He implementado los empleados: Bob Esponja, Calamardo y Don Cangrejo. (Me dolía la cabeza no tenía imaginación para más en ese momento).
 ![alt text](/capturas/e7.png)
 
 ## Incidencias
